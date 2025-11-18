@@ -1,0 +1,41 @@
+{% load static %}
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>about us</title>
+    <link rel="stylesheet" href="{% static 'css/styling.css' %}">
+</head>
+<h1> PJ's construction company</h1>
+<body>
+<nav>
+    <ul>
+        <li><a href="{% url 'index' %}">Home</a></li>
+        <li><a href="{% url 'services' %}">Our services</a></li>
+        <li><a href="{% url 'Gallery' %}">gallery</a></li>
+        <li><a href="{% url 'contact' %}">contact</a></li>
+    </ul>
+</nav>
+<img src="{% static  'images/cons.jpg' %}" alt="" height="400" width="1100"><br>
+<h2>About us page</h2>
+<p><span>Welcome to PJ's construction company, where quality craftsmanship meets dependable service.<br> With over 10 years of experience in the construction industry, we take pride in delivering exceptional building solutions tailored to our clients’ needs.</span></p>
+    <p><span>From residential and commercial construction to renovations, design-build projects, and infrastructure development, we handle every project with precision, integrity, and a commitment to excellence. </span></p>
+    <p><span>Our team of skilled professionals works closely with clients from concept to completion—ensuring every detail aligns with your vision, budget, and timeline.</span></p>
+
+    <p><span>At PJ's construction company, safety, sustainability, and customer satisfaction are at the core of what we do.
+    <br> We believe that every structure we build is more than just a project—it’s a foundation for communities, businesses, and families to grow.</span></p>
+
+    <br> Whether you’re planning a new build, remodel, or large-scale development, we’re here to make your vision a reality.</span></p>
+
+<p><span><b><i>Building trust.Building quality. Building the future.</i></b></span></p>
+<footer class="site-footer">
+<div class="container">
+    <p>&copy;2025 PJ’s Construction Company. All rights reserved</p>
+</div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,73 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PJ’s Construction Company – Our Services</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'css/styling.css' %}">
+</head>
+<body>
+<header>
+    <h1>PJ’s Construction Company</h1>
+</header>
+<nav>
+    <ul>
+        <li><a href="{% url 'index' %}">Home</a></li>
+        <li><a href="{% url 'about' %}">About us</a></li>
+        <li><a href="{% url 'Gallery' %}">gallery</a></li>
+        <li><a href="{% url 'contact' %}">contact </a></li>
+    </ul>
+</nav>
+<img src="{% static 'images/pexels-rquiros-2219024.jpg' %}" alt="" width="1000" height="450">
+  <main class="services-page">
+    <section class="hero">
+      <div class="container">
+        <h2>Our Services</h2>
+        <p>Delivering quality construction solutions across Kenya – residential, commercial & industrial.</p>
+      </div>
+    </section>
+
+    <section class="services-grid container">
+      <div class="service-item">
+        <h3>Residential Construction</h3>
+        <p>We build custom homes, extensions and renovations with high quality, on budget and on time.</p>
+      </div>
+      <div class="service-item">
+        <h3>Commercial Construction</h3>
+        <p>Office buildings, retail outlets, tenant fit-outs and more — tailored to your business needs.</p>
+      </div>
+      <div class="service-item">
+        <h3>Industrial & Infrastructure</h3>
+        <p>Large-scale industrial projects and infrastructure works including warehouses, factories & utilities.</p>
+      </div>
+      <div class="service-item">
+        <h3>Renovation & Remodeling</h3>
+        <p>Transforming existing buildings with upgrades, refurbishments and modern finishes.</p>
+      </div>
+      <div class="service-item">
+        <h3>Project Management & Consultancy</h3>
+        <p>End-to-end project oversight, budgeting, scheduling and consultancy to ensure success.</p>
+      </div>
+      <div class="service-item">
+        <h3>Maintenance & Facility Services</h3>
+        <p>Ongoing maintenance and facility services to keep your property in optimal condition.</p>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="container">
+        <h2>Ready to start your project?</h2>
+        <p>Contact us today for a free consultation and quote.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 PJ’s Construction Company. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

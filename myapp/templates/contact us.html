@@ -1,0 +1,48 @@
+{% load static %}
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/styling.css' %}">
+</head>
+<body>
+<h1>PJ’s Construction Company</h1>
+<nav>
+    <ul>
+        <li><a href="{% url 'index' %}">Home</a></li>
+        <li><a href="{% url 'about' %}">About us</a></li>
+        <li><a href="{% url 'services'%}">Our services</a></li>
+        <li><a href="{% url 'Gallery' %}">gallery</a></li>
+    </ul>
+</nav>
+<img src="{% static 'images/pexels-rezwan-1216589.jpg' %}" alt="" width="1000" height="450">
+<h2>Get in Touch</h2>
+
+<h4>📍 Office Address:</h4>
+<p>PJ’s Construction Company</p>
+<p>123 Builder’s Lane</p>
+<p>Springfield, USA 12345</p>
+
+<h4>📞 Phone:</h4>
+<p>(555) 123-4567</p>
+
+<h4>✉️ Email:</h4>
+<p>info@pjsconstruction.com</p>
+
+<h4>🕒 Business Hours:</H4>
+<p>Monday – Friday: 8:00 AM – 5:00 PM</p>
+<p>Saturday: 9:00 AM – 1:00 PM</p>
+<p>Sunday: Closed</p>
+<footer class="site-footer">
+    <div class="container">
+        <p>&copy;2025 PJ’s Construction Company. All rights reserved</p>
+    </div>
+</footer>
+
+</body>
+</html>

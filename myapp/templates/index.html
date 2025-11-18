@@ -1,0 +1,35 @@
+{% load static %}
+
+
+<!doctype html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="{% static 'css/styling.css' %}">
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Home</title>
+</head>
+<body>
+<!--header-->
+<h1>PJ's construction company</h1>
+<nav>
+    <ul>
+        <li><a href="{% url 'about' %}">About us</a></li>
+        <li><a href="{% url 'services' %}">Our services</a></li>
+        <li><a href="{% url 'Gallery' %}">gallery</a></li>
+        <li><a href="{% url 'contact' %}">contact </a></li>
+    </ul>
+</nav>
+<h2>This is my home page</h2>
+<p><span>Your most reliable construction company </span></p>
+<img src="{% static 'images/pexels-adhitya-andanu-703461-1539097.jpg' %}" alt="" height="450" width="1000">
+<footer class="site-footer">
+    <div class="container">
+        <p>&copy;PJ's construction company. All rights reserved</p>
+    </div>
+</footer>
+
+</body>
+</html>

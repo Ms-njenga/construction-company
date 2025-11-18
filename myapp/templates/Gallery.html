@@ -1,0 +1,37 @@
+{% load static %}
+
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/styling.css' %}">
+</head>
+<body>
+<h1>PJ’s Construction Company</h1>
+<nav>
+    <ul>
+        <li><a href="{% url 'index' %}">Home</a></li>
+        <li><a href="{% url 'about' %}">About us</a></li>
+        <li><a href="{% url 'services' %}">Our services</a></li>
+        <li><a href="{% url 'contact' %}">contact</a></li>
+    </ul>
+</nav>
+<h2>Our gallery</h2>
+<img src="{% static 'images/pexels-marosmarkovic-1451416.jpg' %}" alt="" width="300" height="300">
+<img src="{% static 'images/cons.jpg' %}" alt="" width="300" height="300">
+<img src="{% static 'images/pexels-rquiros-2219024.jpg' %}" alt="" height="300" width="300">
+<img src="{% static 'images/pexels-rezwan-1216589.jpg' %}" alt="" width="300" height="300">
+<img src="{% static 'images/pexels-adhitya-andanu-703461-1539097.jpg' %}" alt="" width="300" height="300">
+<footer class="site-footer">
+    <div class="container">
+        <p>&copy;2025 PJ’s Construction Company. All rights reserved</p>
+    </div>
+</footer>
+
+</body>
+</html>
